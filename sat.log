@@ -1,0 +1,19 @@
+case 0 binary order 92 det exact polarity True
+full permutation sets equal 24
+case 0 sign order 257 det exact polarity True
+case 1 binary order 176 det exact polarity True
+full permutation sets equal 192
+case 1 sign order 481 det exact polarity True
+case 2 binary order 336 det exact polarity False
+case 2 sign order 769 det exact polarity False
+case 3 binary order 260 det exact polarity True
+case 3 sign order 609 det exact polarity True
+case 4 binary order 264 det exact polarity True
+case 4 sign order 633 det exact polarity True
+case 5 binary order 352 det exact polarity True
+case 5 sign order 817 det symbolic only polarity True
+case 6 binary order 1032 det symbolic only polarity True
+case 6 sign order 2097 det symbolic only polarity True
+case 7 binary order 1880 det symbolic only polarity False
+case 7 sign order 3905 det symbolic only polarity False
+SAT PASS

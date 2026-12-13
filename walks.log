@@ -1,0 +1,9 @@
+width,T,(residual size,negative) for loops, all square cycles, all short walks -> frequency
+(1, 1, (1, False), (1, False), (1, False)) 16
+(2, 2, (1, False), (1, False), (1, False)) 24
+(3, 1, (1, False), (1, False), (1, False)) 8
+(4, 0, (2, False), (2, False), (1, True)) 4
+(4, 1, (1, False), (1, False), (1, False)) 16
+(4, 4, (2, False), (2, False), (1, False)) 4
+(8, 2, (1, False), (1, False), (1, False)) 18
+WALKS PASS

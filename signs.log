@@ -1,0 +1,5 @@
+signed order 3, all 512 inputs, two count identities PASS
+order 257 padding factors 6 restricted K,P,T 64 48 12 normalized P,T after factoring 48000000 8748
+order 481 padding factors 10 restricted K,P,T 512 384 96 normalized P,T after factoring 3840000000000 5668704
+order 473 padding factors 10 restricted K,P,T 1024 640 80 normalized P,T after factoring 6400000000000 4723920
+SIGNS PASS

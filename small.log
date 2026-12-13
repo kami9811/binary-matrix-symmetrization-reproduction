@@ -1,0 +1,9 @@
+order 1 all 2 tested at width <= 3 2 (dual,polar) [((True, True), 2)]
+order 2 all 16 tested at width <= 3 16 (dual,polar) [((False, False), 4), ((True, True), 12)]
+order 3 all 512 tested at width <= 3 512 (dual,polar) [((False, False), 264), ((True, True), 248)]
+order 4 all 65536 tested at width <= 3 65080 (dual,polar) [((False, False), 49792), ((True, True), 15288)]
+order 5 all 33554432 tested at width <= 3 33394000 (dual,polar) [((False, False), 30764000), ((True, True), 2630000)]
+tested 33459610
+triangle 0 width 2 dual True positive True P 2 T 2
+triangle 1 width 2 dual True positive False P 0 T 0
+SMALL PASS

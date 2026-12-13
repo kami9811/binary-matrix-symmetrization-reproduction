@@ -1,0 +1,5 @@
+order 92 solutions 3 kernel 4 K 32 P 24 T 6 orbit size 4
+order 176 solutions 3 kernel 4 K 256 P 192 T 48 orbit size 4
+order 260 solutions 2 kernel 4 K 2048 P 1024 T 256 orbit size 4
+order 264 solutions 4 kernel 8 K 4096 P 2048 T 256 orbit size 8
+COUNTS PASS

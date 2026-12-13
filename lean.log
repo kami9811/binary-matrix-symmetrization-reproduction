@@ -1,0 +1,8 @@
+'Symmetrization.Square.incidence' depends on axioms: [propext]
+'Symmetrization.Square.endpoints_determine_edge' depends on axioms: [propext]
+'Symmetrization.Square.both_bits' depends on axioms: [propext]
+'Symmetrization.Square.possible_vertex_images' depends on axioms: [propext]
+'Symmetrization.Square.square_condition' depends on axioms: [propext]
+'Symmetrization.Square.commutator' depends on axioms: [propext]
+'Symmetrization.Square.exactly_one' does not depend on any axioms
+'Symmetrization.Square.injectivity_on_triple' does not depend on any axioms
